@@ -1,12 +1,15 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-
+import { About } from "./pages/about/about";
+import { Home } from "./pages/home/home";
+import { Contact } from "./pages/contact/contact";
+import { Menu } from './components/menu/menu';
 @Component({
-  imports: [RouterOutlet],
-  selector: 'app-root',
-  styleUrl: './app.css',
-  templateUrl: './app.html',
+selector: 'app-root',
+imports: [RouterOutlet,Menu],
+templateUrl: './app.html',
+styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('base-angular');
+protected readonly title = signal('base-angular');
 }
